@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>企业测试邮件 · 249971044 张苏颖</title>
+<style>
+  :root{
+    --navy:#102A43;--navy2:#244B73;--gold:#C8A45C;--gold-soft:#FBF5E9;
+    --ink:#1F2937;--ink2:#4B5563;--muted:#7B8794;--line:#E2E8F0;
+    --bg:#EDF1F6;--ok:#16794C;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;padding:34px 20px 50px}
+  .mail{max-width:880px;margin:0 auto;background:#fff;border:1px solid #D5DEE8;border-radius:8px;box-shadow:0 12px 40px rgba(16,42,67,.10);overflow:hidden}
+  .bar{background:var(--navy);color:#fff;padding:11px 26px;display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.4px}
+  .bar .brand{display:flex;align-items:center;gap:9px}
+  .bar .brand b{color:#E8D3A8;font-weight:700}
+  .bar .sent{display:flex;align-items:center;gap:7px;color:#BEE9D3}
+  .bar .sent i{width:7px;height:7px;background:#4CD08A;border-radius:50%;display:inline-block}
+  .head{padding:24px 30px 18px;border-bottom:1px solid var(--line)}
+  .subject{font-size:19px;font-weight:700;color:var(--navy);line-height:1.5;margin-bottom:18px}
+  .field{display:grid;grid-template-columns:74px 1fr;gap:8px 14px;padding:7px 0;font-size:13.5px;align-items:start}
+  .field dt{color:var(--muted);font-size:12.5px;text-align:right;padding-top:2px}
+  .field dd{color:var(--ink)}
+  .person{display:inline-block;border-radius:3px;padding:1px 9px;margin:2px 6px 2px 0;font-size:12.5px;white-space:nowrap}
+  .person.to{background:#EAF1F8;border:1px solid #D2E1F0;color:var(--navy)}
+  .person.cc{background:var(--gold-soft);border:1px solid #E8D9B8;color:#7A5B21}
+  .attach{display:inline-flex;align-items:center;gap:7px;background:#F7F9FB;border:1px solid var(--line);border-radius:4px;padding:4px 11px;font-size:12.5px;color:var(--navy2);margin:2px 6px 2px 0}
+  .attach .html{background:#244B73;color:#fff;font-size:9px;font-weight:700;padding:1px 5px;border-radius:2px;letter-spacing:.5px}
+  .attach .xls{background:#1E7145;color:#fff;font-size:9px;font-weight:700;padding:1px 5px;border-radius:2px;letter-spacing:.5px}
+  .body{padding:26px 30px 24px;font-size:14px;color:var(--ink2);line-height:1.9}
+  .body > p{margin-bottom:12px}
+  .conclusion{background:#F4F8FC;border-left:3px solid var(--navy2);padding:10px 15px;margin:14px 0 22px;color:var(--ink);font-size:13.5px}
+  h3{font-size:14.5px;color:var(--navy);margin:22px 0 9px;padding-bottom:6px;border-bottom:1px solid #E8EEF4;letter-spacing:.3px}
+  h3 span{color:var(--gold);margin-right:7px}
+  ul{list-style:none}
+  ul li{position:relative;padding-left:17px;margin:5px 0;font-size:13.5px}
+  ul li::before{content:"";position:absolute;left:0;top:11px;width:5px;height:5px;background:var(--navy2);border-radius:1px}
+  table{width:100%;border-collapse:collapse;margin:10px 0 12px;font-size:13px}
+  th,td{padding:8px 12px;border:1px solid var(--line);text-align:left}
+  th{background:#F2F6FA;color:var(--navy);font-weight:700}
+  .risk{background:#FCF8F1;border:1px solid #EDE2CE;border-radius:5px;padding:11px 15px;margin:9px 0;font-size:13.5px;color:var(--ink2)}
+  .risk b{color:var(--navy)}
+  .risk .tag{display:inline-block;background:#C8A45C;color:#fff;font-size:11px;font-weight:700;padding:0 7px;border-radius:2px;margin-right:8px}
+  .sig{margin-top:28px;padding-top:16px;border-top:1px dashed #DCE4ED;font-size:13px;line-height:1.85;color:var(--ink2)}
+  .sig b{font-size:14px;color:var(--navy)}
+  .foot{background:#F7FAFC;border-top:1px solid var(--line);padding:10px 30px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  .foot .ok{color:var(--ok);font-weight:700}
+  @media(max-width:680px){
+    .field{grid-template-columns:1fr;gap:2px}
+    .field dt{text-align:left}
+    .bar,.head,.body,.foot{padding-left:18px;padding-right:18px}
+    table{display:block;overflow-x:auto}
+  }
+  @media print{body{background:#fff;padding:0}.mail{box-shadow:none;border:none}}
+</style>
+</head>
+<body>
+
+<div class="mail">
+  <div class="bar">
+    <div class="brand"><b>企业邮箱</b>｜质量保障部 · 测试组</div>
+    <div class="sent"><i></i>草稿 · 待发送</div>
+  </div>
+
+  <div class="head">
+    <div class="subject">【测试结果同步】患者术后随访管理系统 功能测试执行结果、缺陷清单与上线建议</div>
+    <dl>
+      <div class="field"><dt>主送</dt><dd><span class="person to">项目负责人</span><span class="person to">技术负责人（开发）</span></dd></div>
+      <div class="field"><dt>抄送</dt><dd><span class="person cc">测试负责人</span><span class="person cc">QA 经理</span><span class="person cc">开发组</span><span class="person cc">运维发布组</span></dd></div>
+      <div class="field"><dt>附件</dt><dd><span class="attach"><span class="html">HTML</span>全部用例执行汇总-249971044-张苏颖.html</span><span class="attach"><span class="xls">XLSX</span>患者术后随访管理系统缺陷记录-249971044-张苏颖.xlsx</span></dd></div>
+      <div class="field"><dt>时间</dt><dd>2026-12-31 11:30</dd></div>
+    </dl>
+  </div>
+
+  <div class="body">
+    <p>各位好：</p>
+    <p>患者术后随访管理系统（造口患者术后回访应用系统）本轮功能测试已执行完毕，覆盖 12/22~12/30 三个场次细化的 20 个模块需求，对应的测试用例已全部执行并回填结果，缺陷已全部登记至禅道。现将测试内容、结果与风险同步如下。</p>
+    <div class="conclusion"><b>总体结论：有条件通过。</b>本轮共发现 63 条 P0 缺陷，集中在权限越权、唯一性校验与重复提交三类共性问题，建议按模块统一整改并由开发修复后安排一轮回归复测；性能类 84 条用例因暂无独立压测环境记为跳过，需在下轮补齐。</div>
+
+    <h3><span>一、</span>测试内容</h3>
+    <ul>
+      <li>测试对象：患者术后随访管理系统（Web 端后台 + 患者端），测试环境为本机部署的造口回访系统</li>
+      <li>需求与用例来源：20 个模块的需求细化文档经评审（「通过 / 有条件通过」）后生成测试用例，覆盖系统管理、组织管理、随访管理、消息管理四大域</li>
+      <li>功能测试：执行 991 条用例，含正常流程、异常场景、边界值、权限校验四类</li>
+      <li>接口测试：按接口测试用例（JMeter .jmx）覆盖核心接口的入参校验与鉴权场景</li>
+      <li>性能测试：84 条性能类用例按基线指标设计，本轮无独立压测环境，记跳过并登记后续补测</li>
+      <li>缺陷管理：未通过用例逐条登记禅道，缺陷编号 #4~#66，共 63 条</li>
+      <li>执行时间：2026-12-31 09:00–11:30；执行人：张苏颖</li>
+    </ul>
+
+    <h3><span>二、</span>测试结果</h3>
+    <table>
+      <thead><tr><th style="width:16%">测试方式</th><th style="width:28%">执行规模 / 条件</th><th>结果数据</th><th style="width:14%">判定</th></tr></thead>
+      <tbody>
+        <tr><td>功能测试</td><td>991 条用例 / 20 个模块</td><td>通过 844 条（85.2%），未通过 63 条（6.4%），跳过 84 条（8.5%）</td><td>待修复</td></tr>
+        <tr><td>接口测试</td><td>核心接口入参 / 鉴权 / 异常响应</td><td>主流程通过；越权接口未拦截，见缺陷清单权限类</td><td>待修复</td></tr>
+        <tr><td>性能测试</td><td>84 条性能类用例</td><td>无独立压测环境，本轮跳过未执行</td><td>待补测</td></tr>
+        <tr><td>缺陷登记</td><td>63 条未通过用例逐条提单</td><td>P0 63 条，禅道编号 #4~#66</td><td>待修复</td></tr>
+      </tbody>
+    </table>
+    <p>各模块的用例执行明细、失败清单与缺陷编号见附件《全部用例执行汇总-249971044-张苏颖.html》与《患者术后随访管理系统缺陷记录-249971044-张苏颖.xlsx》。</p>
+
+    <h3><span>三、</span>测试风险</h3>
+    <div class="risk"><span class="tag">P0</span><b>权限越权类缺陷 21 条：</b>多模块存在将 URL 或请求参数中的对象 ID 改为他人数据后仍可访问的情况（如患者列表、家属管理、手术信息、问卷与量表等），接口未做数据范围校验且未记录审计日志。该类问题涉及患者隐私，建议作为最高优先级统一整改，并在网关层加统一的数据范围拦截。</div>
+    <div class="risk"><span class="tag">P0</span><b>唯一性校验缺失 21 条：</b>账号、科室编码、工号、身份证号、手机号、问卷/量表名称等重复提交后仍保存成功，出现重复记录，影响后续随访计划与统计口径。建议在服务层补唯一约束并给出冲突字段提示。</div>
+    <div class="risk"><span class="tag">P0</span><b>重复提交与幂等缺失 21 条：</b>连续点击提交或网络重试场景下生成两条记录，未按幂等键拦截。建议提交按钮防重 + 服务端幂等键双保险。</div>
+    <div class="risk"><span class="tag">提示</span><b>性能类 84 条用例未执行：</b>当前仅有单机开发环境，无压测工具与独立测试环境，指标（列表查询 ≤2s、保存 ≤1.5s 等）尚未验证，请在环境就绪后补测并回填结果。</div>
+    <p>请项目负责人与开发负责人于 <b>2027 年 1 月 3 日 17:00 前</b>回复确认整改排期，整改完成后测试组安排一轮回归复测，复测通过再评估上线。</p>
+
+    <div class="sig">
+      <b>张苏颖</b>｜测试工程师<br>
+      质量保障部 · 测试组｜软件工程专业 24 软工 10 班｜学号 249971044<br>
+      2026 年 12 月 31 日
+    </div>
+  </div>
+
+  <div class="foot">
+    <span class="ok">✓ 草稿已生成 · 主送 2 人、抄送 4 组，可复制正文粘入邮箱发送</span>
+    <span>归档位置：课程作业 / 患者术后随访管理系统 / 12-31 测试交付</span>
+  </div>
+</div>
+
+</body>
+</html>
